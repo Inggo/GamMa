@@ -1,0 +1,21 @@
+[package]
+name = "gamma"
+version = "0.1.0"
+edition = "2024"
+description = "Add, launch and manage sandboxed non-Steam games on Linux"
+license = "MIT"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6", features = ["derive"] }
+crc32fast = "1.5.6"
+gamma-arfi = { git = "https://github.com/Inggo/GamMa-ArFi" }
+iced = { version = "0.14", default-features = false, features = ["tiny-skia", "x11", "wayland", "thread-pool", "linux-theme-detection", "crisp", "web-colors", "image-without-codecs", "svg"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+libc = "0.2.191"
+regex = "1.13.2"
+rfd = "0.18"
+tempfile = "3.27.0"
+
+[profile.release]
+strip = true

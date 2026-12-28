@@ -1,0 +1,4 @@
+# Copy to .cargo/config.toml (git-ignored) to build against a local ArFi
+# checkout next to this one instead of the git dependency in Cargo.toml.
+[patch."https://github.com/Inggo/GamMa-ArFi"]
+gamma-arfi = { path = "../GamMa-ArFi" }
